@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+.codemie/
+_answer_key/
+.env
